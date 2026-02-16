@@ -1,0 +1,66 @@
+{
+  "agent_name": "Email Analyzer Agent",
+  "agent_id": "6992ebd92d0876188fd53b4a",
+  "description": "Fetches emails from Outlook, categorizes them (Work, Finance, Newsletters, Personal, etc.), generates concise summaries, and extracts action items or key details. Also responds to conversational queries about the user's inbox.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "emails": [
+      {
+        "sender": "string",
+        "senderEmail": "string",
+        "subject": "string",
+        "summary": "string",
+        "category": "string",
+        "actionItems": [
+          "string"
+        ],
+        "date": "string",
+        "importance": "string",
+        "snippet": "string"
+      }
+    ],
+    "totalAnalyzed": "number",
+    "categoryBreakdown": {
+      "Work": "number",
+      "Finance": "number",
+      "Newsletters": "number",
+      "Personal": "number",
+      "Social": "number",
+      "Promotions": "number",
+      "Updates": "number",
+      "Other": "number"
+    }
+  },
+  "example_response": {
+    "message": "A conversational response message from the agent",
+    "emails": [
+      {
+        "sender": "sample string",
+        "senderEmail": "sample string",
+        "subject": "sample string",
+        "summary": "sample string",
+        "category": "sample string",
+        "actionItems": [
+          "sample string"
+        ],
+        "date": "sample string",
+        "importance": "sample string",
+        "snippet": "sample string"
+      }
+    ],
+    "totalAnalyzed": 0,
+    "categoryBreakdown": {
+      "Work": 0,
+      "Finance": 0,
+      "Newsletters": 0,
+      "Personal": 0,
+      "Social": 0,
+      "Promotions": 0,
+      "Updates": 0,
+      "Other": 0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "agents": [
+    {
+      "node_id": "email_analyzer_agent",
+      "agent_id": "6992ebd92d0876188fd53b4a",
+      "agent_name": "Email Analyzer Agent",
+      "agent_type": "json",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": ["outlook"],
+      "tool_actions": [
+        "OUTLOOK_OUTLOOK_LIST_MESSAGES",
+        "OUTLOOK_OUTLOOK_SEARCH_MESSAGES",
+        "OUTLOOK_OUTLOOK_GET_MESSAGE"
+      ],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_knowledge_base": false,
+      "response_schema_file": "response_schemas/email_analyzer_agent_response.json"
+    }
+  ],
+  "workflow_file": "workflow.json",
+  "total_agents": 1
+}

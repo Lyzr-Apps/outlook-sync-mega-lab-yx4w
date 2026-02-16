@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "email_analyzer_agent",
+      "type": "Agent",
+      "label": "Email Analyzer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Result",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "email_analyzer_agent"
+    },
+    {
+      "source": "email_analyzer_agent",
+      "target": "output_node"
+    }
+  ]
+}
